@@ -1,0 +1,14 @@
+<component name="ArtifactManager">
+  <artifact type="war" name="cookieshop:war">
+    <output-path>$PROJECT_DIR$/target</output-path>
+    <properties id="maven-jee-properties">
+      <options>
+        <module>cookieshop</module>
+        <packaging>war</packaging>
+      </options>
+    </properties>
+    <root id="archive" name="cookieshop-1.0-SNAPSHOT.war">
+      <element id="artifact" artifact-name="cookieshop:war exploded" />
+    </root>
+  </artifact>
+</component>
